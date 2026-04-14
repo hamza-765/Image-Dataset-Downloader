@@ -7,15 +7,15 @@ import io
 import hashlib
 import time
 import random
-
+from config import RAW_DIR
+from db.database import add_image
 # Use the new package name if installed, else fallback
 try:
     from ddgs import DDGS
 except ImportError:
-    from duckduckgo_search import DDGS
+    from ddgs import DDGS
 
-from ..config import RAW_DIR
-from ..db.database import add_image
+
 
 async def download_image(session, url, idx, query, max_retries=2):
     """Download a single image, validate, and save."""

@@ -1,6 +1,8 @@
 from PyQt6.QtWidgets import QWidget, QVBoxLayout, QLabel
 from PyQt6.QtCore import Qt, pyqtSignal
 from PyQt6.QtGui import QPixmap, QPainter, QPen, QBrush
+from config import RAW_DIR
+from db.database import add_image
 
 class ThumbnailWidget(QWidget):
     clicked = pyqtSignal(int)

@@ -1,7 +1,7 @@
 import os
 from PyQt6.QtCore import Qt, QThread, pyqtSignal
 from PyQt6.QtGui import QPixmap
-from ..config import THUMB_DIR
+from config import THUMB_DIR   # new
 
 class ImageLoader(QThread):
     """Thread to load a thumbnail from disk or generate it."""

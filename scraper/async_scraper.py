@@ -5,8 +5,8 @@ from pathlib import Path
 from PIL import Image
 import io
 import hashlib
-from ..config import RAW_DIR
-from ..db.database import add_image
+from config import RAW_DIR
+from db.database import add_image
 
 async def download_image(session, url, idx):
     """Download a single image and save it to disk."""

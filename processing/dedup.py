@@ -1,7 +1,6 @@
 from PIL import Image
 import imagehash
-from ..db.database import update_phash
-
+from db.database import update_phash
 def compute_phash(filepath):
     try:
         img = Image.open(filepath)
@@ -12,7 +11,7 @@ def compute_phash(filepath):
 
 def deduplicate_all():
     """Compute phash for all images without one and mark near-duplicates."""
-    from ..db.database import get_all_unreviewed  # careful: avoid circular import
+    from db.database import get_all_unreviewed
     rows = get_all_unreviewed()
     phashes = {}
     for row in rows:

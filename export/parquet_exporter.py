@@ -2,8 +2,8 @@ import pandas as pd
 import pyarrow as pa
 import pyarrow.parquet as pq
 from pathlib import Path
-from ..db.database import get_connection
-from ..config import PARQUET_COMPRESSION
+from db.database import get_connection
+from config import PARQUET_COMPRESSION
 
 def export_to_parquet(output_path):
     conn = get_connection()

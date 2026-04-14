@@ -3,10 +3,11 @@
 from PyQt6.QtWidgets import QScrollArea, QWidget, QGridLayout, QSizePolicy
 from PyQt6.QtCore import Qt, QThread, pyqtSignal, QSize
 from PyQt6.QtGui import QPixmap
-from .thumbnail_widget import ThumbnailWidget
-from .workers import ImageLoader   # <-- import from workers
+from gui.thumbnail_widget import ThumbnailWidget
+from config import THUMB_DIR
+from gui.workers import ImageLoader   # new
 import os
-from ..config import THUMB_DIR
+
 
 # No ImageLoader class definition here anymore
 

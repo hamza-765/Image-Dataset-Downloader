@@ -1,7 +1,6 @@
 import sqlite3
 from pathlib import Path
-from ..config import DB_PATH
-
+from config import DB_PATH
 def get_connection():
     conn = sqlite3.connect(str(DB_PATH))
     conn.row_factory = sqlite3.Row

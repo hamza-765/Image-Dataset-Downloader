@@ -7,10 +7,10 @@ from PyQt6.QtWidgets import (
 from PyQt6.QtCore import Qt, QTimer
 from PyQt6.QtGui import QKeyEvent, QPixmap, QAction
 
-from .image_grid import ImageGrid
-from ..db.database import get_all_unreviewed, update_status
-from ..config import HOTKEY_KEEP, HOTKEY_DISCARD, HOTKEY_NEXT, HOTKEY_PREV
-from .workers import DeduplicationWorker, AutoTagWorker, ParquetExportWorker  # new imports
+from gui.image_grid import ImageGrid
+from db.database import get_all_unreviewed, update_status
+from config import HOTKEY_KEEP, HOTKEY_DISCARD, HOTKEY_NEXT, HOTKEY_PREV
+from gui.workers import DeduplicationWorker, AutoTagWorker, ParquetExportWorker  # new imports
 
 
 class MainWindow(QMainWindow):

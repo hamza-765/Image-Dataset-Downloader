@@ -1,6 +1,6 @@
 import json
 import numpy as np
-from ..config import AUTO_TAG_LABELS, AUTO_TAG_THRESHOLD
+from config import AUTO_TAG_LABELS, AUTO_TAG_THRESHOLD
 
 def auto_tag_image(filepath):
     """Return a dict of tags with confidences using CLIP."""
@@ -16,8 +16,7 @@ def auto_tag_image(filepath):
     return filtered
 
 def tag_all_images():
-    """Run auto‑tagging on all unreviewed images."""
-    from ..db.database import get_all_unreviewed, update_auto_tags
+    from db.database import get_all_unreviewed, update_auto_tags
     rows = get_all_unreviewed()
     for row in rows:
         tags = auto_tag_image(row['filepath'])

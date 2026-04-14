@@ -4,11 +4,11 @@ from PyQt6.QtWidgets import QApplication, QDialog, QVBoxLayout, QHBoxLayout, QLa
 from PyQt6.QtCore import Qt
 
 # Relative imports from within the package
-from .gui.main_window import MainWindow
-from .db.database import init_db
-from .processing.dedup import deduplicate_all
-from .processing.auto_tag import tag_all_images
-from .scraper.search_scraper import search_and_download
+from gui.main_window import MainWindow
+from db.database import init_db
+from processing.dedup import deduplicate_all
+from processing.auto_tag import tag_all_images
+from scraper.search_scraper import search_and_download
 
 
 class DownloadSettingsDialog(QDialog):
